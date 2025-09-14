@@ -1,0 +1,159 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #ff4b2b;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  font-size: 1.5rem;
+}
+header nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 2rem;
+  background: url('images/food-bg.jpg') no-repeat center center/cover;
+  color: white;
+}
+.hero h2 {
+  font-size: 2rem;
+}
+
+/* Menu */
+.menu {
+  padding: 2rem;
+  text-align: center;
+}
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.item {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.item img {
+  width: 100%;
+  border-radius: 10px;
+}
+.item h3 {
+  margin: 10px 0;
+}
+.item button {
+  background: #ff4b2b;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.item button:hover {
+  background: #e63900;
+}
+
+/* Cart */
+.cart, .order {
+  padding: 2rem;
+  text-align: center;
+}
+#cart-items {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+#cart-items li {
+  margin: 5px 0;
+}
+
+/* Order form */
+form input, form button {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 0.5rem auto;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  background: #ff4b2b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+form button:hover {
+  background: #e63900;
+}
+
+/* Admin dashboard */
+.admin {
+  padding: 2rem;
+}
+.admin table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.admin th, .admin td {
+  border: 1px solid #ccc;
+  padding: 0.8rem;
+  text-align: center;
+}
+.admin th {
+  background: #ff4b2b;
+  color: white;
+}
+.admin button {
+  margin: 0 5px;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.admin .approve {
+  background: #28a745;
+  color: white;
+}
+.admin .decline {
+  background: #dc3545;
+  color: white;
+}
+.admin .delete {
+  background: #e63900;
+  color: white;
+}
+.admin .edit {
+  background: #0073e6;
+  color: white;
+}
+
+
+
